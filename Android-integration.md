@@ -1,4 +1,4 @@
-Add following to your AndroidManifest.xml:
+Add missing to your AndroidManifest.xml:
 -----------------------
 ```xml
 <uses-permission android:name="android.permission.INTERNET" />
