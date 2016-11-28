@@ -12,6 +12,7 @@ Requirements and Dependencies
 Integration
 -----------------------
 FlyMob SDK distributed as a compiled *.ane binary. 
+* [Android integration](https://github.com/Flymob/AdobeAirExtension/wiki/Android-integration)
 
 ### Flash Builder
 Include the ANE file for the native extension in your library path. Then you can use Flash Builder to compile your ActionScript code. Do the following steps, which use Flash Builder 4.5:
