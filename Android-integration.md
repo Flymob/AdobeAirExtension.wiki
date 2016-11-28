@@ -1,4 +1,4 @@
-# Add following to AndroidManifest.xml:
+## Add following to AndroidManifest.xml:
 
 ```xml
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
