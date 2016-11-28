@@ -1,12 +1,6 @@
 Add following to your AndroidManifest.xml:
 -----------------------
 ```xml
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-	xmlns:tools="http://schemas.android.com/tools"
-	    package="com.flymob.sdk"
-	    android:versionCode="169"
-	    android:versionName="1.6.9" > 
-
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
@@ -155,5 +149,4 @@ Add following to your AndroidManifest.xml:
 
         <!--Vungle end-->
     </application>
-</manifest>
 ```
