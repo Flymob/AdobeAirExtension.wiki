@@ -45,7 +45,7 @@ Interstitial
 
 To display interstitial ad first of all you should initialize FlyMob SDK with following method:
 ```actionscript
-FlyMobANE.interstitialInitialize(123456);
+FlyMobANE.interstitialInitialize(605778);
 ``` 
 
 Use `FlyMobANE.interstitialLoad()` method to load interstitial ad and `FlyMobANE.interstitialShow()` to show it. You could check if your ad was successfully loaded with the following method `FlyMobANE.interstitialIsReady():Boolean`.
@@ -57,7 +57,7 @@ Rewarded Video
 
 Initialize FlyMob SDK with following method:
 ```actionscript
-FlyMobANE.rewardedVideoInitialize(123456);
+FlyMobANE.rewardedVideoInitialize(759265);
 ``` 
 
 Use `FlyMobANE.rewardedVideoLoad()` method to load rewarded video and `FlyMobANE.rewardedVideoShow()` to show it. You could check if your ad was successfully loaded with the following method `FlyMobANE.rewardedVideoIsReady():Boolean`.
