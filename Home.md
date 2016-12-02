@@ -60,7 +60,7 @@ Also extension provides several ad lifecycle callbacks:
 
 
 For example:
-```
+```actionscript
 FlyMobANE.getInstance().addEventListener("interstitialDidLoadAd", callback);
 ```
 
@@ -87,7 +87,7 @@ Also extension provides several ad lifecycle callbacks:
 
 
 For example:
-```
+```actionscript
 FlyMobANE.getInstance().addEventListener("rewardedVideoDidLoadAd", callback);
 ```
 
