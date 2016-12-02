@@ -45,10 +45,24 @@ Interstitial
 
 To display interstitial ad first of all you should initialize FlyMob SDK with following method:
 ```actionscript
-FlyMobANE.interstitialInitialize(605778);
+FlyMobANE.getInstance().interstitialInitialize(605778);
 ``` 
 
-Use `FlyMobANE.interstitialLoad()` method to load interstitial ad and `FlyMobANE.interstitialShow()` to show it. You could check if your ad was successfully loaded with the following method `FlyMobANE.interstitialIsReady():Boolean`.
+Use `FlyMobANE.getInstance().interstitialLoad()` method to load interstitial ad and `FlyMobANE.getInstance().interstitialShow()` to show it. You could check if your ad was successfully loaded with the following method `FlyMobANE.getInstance().interstitialIsReady():Boolean`.
+
+Also extension provides several ad lifecycle callbacks:
+* interstitialDidLoadAd
+* interstitialDidFailToLoadAd
+* interstitialDidShow
+* interstitialDidClick
+* interstitialDidClose
+* interstitialDidExpire
+
+
+For example:
+```
+FlyMobANE.getInstance().addEventListener("interstitialDidLoadAd", callback);
+```
 
 Note that interstitial ad should be fully loaded before showing. 
 
@@ -57,11 +71,24 @@ Rewarded Video
 
 Initialize FlyMob SDK with following method:
 ```actionscript
-FlyMobANE.rewardedVideoInitialize(759265);
+FlyMobANE.getInstance().rewardedVideoInitialize(759265);
 ``` 
 
-Use `FlyMobANE.rewardedVideoLoad()` method to load rewarded video and `FlyMobANE.rewardedVideoShow()` to show it. You could check if your ad was successfully loaded with the following method `FlyMobANE.rewardedVideoIsReady():Boolean`.
+Use `FlyMobANE.getInstance().rewardedVideoLoad()` method to load rewarded video and `FlyMobANE.getInstance().rewardedVideoShow()` to show it. You could check if your ad was successfully loaded with the following method `FlyMobANE.getInstance().rewardedVideoIsReady():Boolean`.
 
-Also extension provides several ad lifecycle callbacks: 
+Also extension provides several ad lifecycle callbacks:
+* rewardedVideoDidLoadAd
+* rewardedVideoDidFailToLoadAd
+* rewardedVideoDidShow
+* rewardedVideoDidComplete
+* rewardedVideoDidStart
+* rewardedVideoDidClose
+* rewardedVideoDidExpire
+
+
+For example:
+```
+FlyMobANE.getInstance().addEventListener("rewardedVideoDidLoadAd", callback);
+```
 
 Note that rewarded video should be fully loaded before showing. 
