@@ -14,32 +14,6 @@ Integration
 FlyMob SDK distributed as a compiled *.ane binary. 
 * [Android integration](https://github.com/Flymob/AdobeAirExtension/wiki/Android-integration)
 
-### Flash Builder
-Include the ANE file for the native extension in your library path. Then you can use Flash Builder to compile your ActionScript code. Do the following steps, which use Flash Builder 4.5:
-
-1. Change the filename extension of the ANE file from .ane to .swc. This step is necessary so that Flash Builder can find the file.
-2. Select Project > Properties on your Flash Builder project.
-3. Select the Flex Build Path in the Properties dialog box.
-4. In the Library Path tab, select Add SWC....
-5. Browse to the SWC file and select Open.
-6. Select OK in the Add SWC... dialog box.
-7. The ANE file now appears in the Library Path tab in the Properties dialog box.
-8. Expand the SWC file entry. Double-click Link Type to open the Library Path Item Options dialog box.
-9. In the Library Path Item Options dialog box, change the Link Type to External.
-
-Now you can compile your application using, for example, Project > Build Project.
-
-### Flash Professional
-
-1. Change the filename extension of the ANE file from .ane to .swc. This step is necessary so that Flash Professional can find the file.
-2. Select File > ActionScript Settings on your FLA file.
-3. Select the Library Path tab in the Advanced ActionScript 3.0 Settings dialog box.
-4. Select the Browse To SWC File button.
-5. Browse to the SWC file and select Open. 
-6. The SWC file now appears in the Library Path tab in the Advanced ActionScript 3.0 Settings dialog box
-7. With the SWC file selected, select the button Select Linkage Options For A Library.
-8. In the Library Path Item Options dialog box, change the Link Type to External. 
-
 Interstitial
 -----------------------
 
