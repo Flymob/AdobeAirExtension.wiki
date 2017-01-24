@@ -48,7 +48,7 @@ Initialize FlyMob SDK with following method:
 FlyMobANE.getInstance().rewardedVideoInitialize(759265);
 ``` 
 
-Use `FlyMobANE.getInstance().rewardedVideoLoad()` method to load rewarded video and `FlyMobANE.getInstance().rewardedVideoShow()` to show it. You could check if your ad was successfully loaded with the following method `FlyMobANE.getInstance().rewardedVideoIsReady():Boolean`.
+Use `FlyMobANE.getInstance().rewardedVideoShow()` to show Rewarded Video. You could check if your ad was successfully loaded with the following method `FlyMobANE.getInstance().rewardedVideoIsReady():Boolean`.
 
 Also extension provides several ad lifecycle callbacks:
 * rewardedVideoDidLoadAd
