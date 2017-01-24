@@ -52,12 +52,10 @@ Use `FlyMobANE.getInstance().rewardedVideoLoad()` method to load rewarded video 
 
 Also extension provides several ad lifecycle callbacks:
 * rewardedVideoDidLoadAd
-* rewardedVideoDidFailToLoadAd
 * rewardedVideoDidShow
 * rewardedVideoDidComplete
 * rewardedVideoDidStart
 * rewardedVideoDidClose
-* rewardedVideoDidExpire
 
 
 For example:
