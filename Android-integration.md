@@ -35,7 +35,7 @@ Add missing to your AndroidManifest.xml:
         android:exported="false" />
     <meta-data
         android:name="com.google.android.gms.version"
-        android:value="7095000" />
+        android:value="8487000" />
 
     <!--AdMob-->
     <activity
